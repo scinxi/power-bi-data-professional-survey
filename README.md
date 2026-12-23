@@ -2,8 +2,8 @@
 
 A two-page Power BI dashboard built from the "Data Professional Survey" (630 responses). I started from Alex The Analyst's "Power BI in Under 3 Hours" guided project, then extended it with my own data cleaning, a new analysis page and written insights.
 
-![Page 1](images/dashboard-page1.png)
-![Page 2](images/dashboard-page2.png)
+![Page 1](dashboard-page1.png)
+![Page 2](dashboard-page2.png)
 
 ## Key findings
 
@@ -32,7 +32,7 @@ Power BI Desktop, Power Query (M), Excel.
 ## Files
 
 - `First_Project.pbix`: the dashboard.
-- `images/`: screenshots of both pages.
+- dashboard-page1.png and dashboard-page2.png: screenshots of both pages.
 
 ## Data and credit
 
